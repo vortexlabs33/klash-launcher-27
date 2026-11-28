@@ -5,15 +5,6 @@
     android:layout_height="match_parent"
     android:background="#0D0F14">
 
-    <!-- Default POWERED BY KLASHWORLD wallpaper -->
-    <ImageView
-        android:id="@+id/wallpaper_image"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:contentDescription="@string/powered_by_klashworld"
-        android:scaleType="centerCrop"
-        android:src="@drawable/wallpaper_klashworld_default" />
-
     <!-- Subtle dark scrim for clear text & icon readability -->
     <View
         android:layout_width="match_parent"
