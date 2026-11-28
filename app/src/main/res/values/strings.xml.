@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KLASH LAUNCHER 27</string>
+    <string name="tagline">ONE LAUNCHER. ONE INTERFACE. MORE CONTROL OVER YOUR PHONE.</string>
+    <string name="powered_by_klashworld">POWERED BY KLASHWORLD</string>
+    <string name="search_hint">Search apps, shortcuts &amp; settings</string>
+    <string name="drawer_button">All Apps</string>
+    <string name="control_center_button">Control Center</string>
+</resources>
